@@ -216,7 +216,7 @@ async def _schedule_future_visits(session: AsyncSession, user: User) -> None:
         visit_days=visit_days,
         holidays=holidays,
         from_date=user.registration_date,
-        months_ahead=6,
+        months_ahead=12,
     )
     # existing scheduled dates
     existing_res = await session.execute(
