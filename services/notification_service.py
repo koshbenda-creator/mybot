@@ -69,8 +69,7 @@ async def _process_user(
                 await _send_message(
                     user.telegram_id,
                     f"⏰ Напоминание!\nЗавтра ({tomorrow.strftime('%d.%m.%Y')}) "
-                    f"запланирован визит к точке.\n"
-                    f"Координаты: {user.target_lat}, {user.target_lon}",
+                    f"запланирован визит в инспекцию!.\n",
                 )
                 prelim_visit.prelim_sent = True
                 await session.commit()
